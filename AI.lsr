@@ -4,7 +4,7 @@
 #          zhangmuzhi865-ship-it/surge-rules, v2fly/domain-list-community, blackmatrix7/ios_rule_script,
 #          plus 2026-12-15 audit: all model vendors (by brand) + inference/distribution platforms
 # UPDATED: 2026-12-15
-# TOTAL: 391
+# TOTAL: 489
 # NOTE: Domestic editions of Chinese AI vendors (DeepSeek, Qwen CN, Kimi CN, Doubao...) are NOT here, see AI_CN.lsr (DIRECT).
 #       Their international editions ARE here. Same company, different brands are listed separately.
 
@@ -430,6 +430,111 @@ DOMAIN-SUFFIX,sweep.dev
 DOMAIN-SUFFIX,trypear.ai
 DOMAIN-SUFFIX,voideditor.com
 DOMAIN-SUFFIX,warp.dev
+
+# ===== More: Chinese overseas agents / apps (Manus-class) =====
+DOMAIN-SUFFIX,fellou.ai
+DOMAIN-SUFFIX,felo.ai
+DOMAIN-SUFFIX,flowith.io
+DOMAIN-SUFFIX,monica.im
+DOMAIN-SUFFIX,sider.ai
+DOMAIN-SUFFIX,agnes-ai.com
+DOMAIN-SUFFIX,moxt.ai
+DOMAIN-SUFFIX,happycapy.ai
+DOMAIN-SUFFIX,youware.com
+DOMAIN-SUFFIX,anygen.io
+DOMAIN-SUFFIX,lobehub.com
+DOMAIN-SUFFIX,chathub.gg
+# ===== More: agent platforms / automation distributors =====
+DOMAIN-SUFFIX,n8n.io
+DOMAIN-SUFFIX,make.com
+DOMAIN-SUFFIX,lindy.ai
+DOMAIN-SUFFIX,gumloop.com
+DOMAIN-SUFFIX,relevanceai.com
+DOMAIN-SUFFIX,flowiseai.com
+DOMAIN-SUFFIX,langflow.org
+DOMAIN-SUFFIX,smithery.ai
+DOMAIN-SUFFIX,glama.ai
+DOMAIN-SUFFIX,firecrawl.dev
+DOMAIN-SUFFIX,browserbase.com
+DOMAIN-SUFFIX,hyperbrowser.ai
+DOMAIN-SUFFIX,apify.com
+# ===== More: inference / GPU distributors =====
+DOMAIN-SUFFIX,gmicloud.ai
+DOMAIN-SUFFIX,aihubmix.com
+DOMAIN-SUFFIX,vast.ai
+DOMAIN-SUFFIX,io.net
+DOMAIN-SUFFIX,akash.network
+DOMAIN-SUFFIX,primeintellect.ai
+DOMAIN-SUFFIX,coreweave.com
+DOMAIN-SUFFIX,crusoe.ai
+DOMAIN-SUFFIX,fluidstack.io
+DOMAIN-SUFFIX,shadeform.ai
+DOMAIN-SUFFIX,writer.com
+DOMAIN-SUFFIX,nomic.ai
+DOMAIN-SUFFIX,mixedbread.com
+# ===== More: AI coding / review distributors =====
+DOMAIN-SUFFIX,supermaven.com
+DOMAIN-SUFFIX,greptile.com
+DOMAIN-SUFFIX,qodo.ai
+DOMAIN-SUFFIX,bito.ai
+DOMAIN-SUFFIX,codeflash.ai
+DOMAIN-SUFFIX,mintlify.com
+DOMAIN-SUFFIX,tempo.new
+DOMAIN-SUFFIX,softgen.ai
+DOMAIN-SUFFIX,framer.com
+DOMAIN-SUFFIX,relume.io
+# ===== More: assistants / writing / research =====
+DOMAIN-SUFFIX,notion.com
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,grammarly.com
+DOMAIN-SUFFIX,quillbot.com
+DOMAIN-SUFFIX,deepl.com
+DOMAIN-SUFFIX,copy.ai
+DOMAIN-SUFFIX,writesonic.com
+DOMAIN-SUFFIX,harpa.ai
+DOMAIN-SUFFIX,chatpdf.com
+DOMAIN-SUFFIX,humata.ai
+DOMAIN-SUFFIX,scispace.com
+DOMAIN-SUFFIX,elicit.com
+DOMAIN-SUFFIX,consensus.app
+DOMAIN-SUFFIX,semanticscholar.org
+DOMAIN-SUFFIX,researchrabbit.ai
+DOMAIN-SUFFIX,jenni.ai
+DOMAIN-SUFFIX,paperpal.com
+DOMAIN,search.brave.com
+# ===== More: media generation (image/video/audio/3D) =====
+DOMAIN-SUFFIX,hedra.com
+DOMAIN-SUFFIX,captions.ai
+DOMAIN-SUFFIX,opus.pro
+DOMAIN-SUFFIX,vizard.ai
+DOMAIN-SUFFIX,d-id.com
+DOMAIN-SUFFIX,invideo.io
+DOMAIN-SUFFIX,pictory.ai
+DOMAIN-SUFFIX,fliki.ai
+DOMAIN-SUFFIX,seaart.ai
+DOMAIN-SUFFIX,tensor.art
+DOMAIN-SUFFIX,pollo.ai
+DOMAIN-SUFFIX,creatify.ai
+DOMAIN-SUFFIX,magnific.ai
+DOMAIN-SUFFIX,fish.audio
+DOMAIN-SUFFIX,mureka.ai
+DOMAIN-SUFFIX,meshy.ai
+DOMAIN-SUFFIX,tripo3d.ai
+DOMAIN-SUFFIX,hyper3d.ai
+DOMAIN-SUFFIX,spline.design
+DOMAIN-SUFFIX,csm.ai
+DOMAIN-SUFFIX,murf.ai
+DOMAIN-SUFFIX,play.ht
+DOMAIN-SUFFIX,speechify.com
+DOMAIN-SUFFIX,resemble.ai
+DOMAIN-SUFFIX,fireflies.ai
+DOMAIN-SUFFIX,fathom.video
+DOMAIN-SUFFIX,tldv.io
+DOMAIN-SUFFIX,krisp.ai
+DOMAIN-SUFFIX,notta.ai
+DOMAIN-SUFFIX,plaud.ai
+DOMAIN-SUFFIX,replika.com
+DOMAIN-SUFFIX,janitorai.com
 
 # ===== Apple Intelligence (from ddgksf2013 + kelee) =====
 # Warning: gateway.icloud.com and apps.mzstatic.com are shared Apple services; if iCloud/App Store

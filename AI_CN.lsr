@@ -3,7 +3,7 @@
 #       Proxying them is slower and may be flagged as overseas IP.
 # SOURCES: zhangmuzhi865-ship-it/surge-rules ai-domestic.list, plus 2026-12-15 audit by brand
 # UPDATED: 2026-12-15
-# TOTAL: 54
+# TOTAL: 83
 # International editions (z.ai, qwen.ai, kimi.ai, minimax.io, workbuddy.ai ...) are in AI.lsr
 
 # ===== DeepSeek =====
@@ -90,3 +90,40 @@ DOMAIN-SUFFIX,siliconflow.cn
 DOMAIN-SUFFIX,modelscope.cn
 # Baidu AI Studio
 DOMAIN,aistudio.baidu.com
+# ===== More domestic: coding / office agents by vendor =====
+# Tencent: ima / Marvis / QClaw / Yuanqi / Copilot
+DOMAIN,ima.qq.com
+DOMAIN,marvis.qq.com
+DOMAIN,qclaw.qq.com
+DOMAIN,yuanqi.tencent.com
+DOMAIN,copilot.tencent.com
+# Alibaba: Wukong / QoderWork CN / JVS Claw
+DOMAIN,wukong.dingtalk.com
+DOMAIN-SUFFIX,qoderwork.cn
+DOMAIN,jvs.wuying.aliyun.com
+# ByteDance: Trae CN / MarsCode CN
+DOMAIN-SUFFIX,trae.cn
+DOMAIN-SUFFIX,marscode.cn
+# Baidu: Miaoda / Chat
+DOMAIN-SUFFIX,miaoda.cn
+DOMAIN,chat.baidu.com
+# Meituan CatPaw / JD JoyCode / Ant CodeFuse / Zhipu CodeGeeX+AutoGLM
+DOMAIN,catpaw.meituan.com
+DOMAIN,ai.catpaw.meituan.com
+DOMAIN,joycode.jd.com
+DOMAIN,codefuse.alipay.com
+DOMAIN-SUFFIX,codegeex.cn
+DOMAIN,autoglm.zhipuai.cn
+# iFlytek Astron / Youdao LobsterAI / 360 Zhinao+Nano / Agnes CN
+DOMAIN,agent.xfyun.cn
+DOMAIN,lobsterai.youdao.com
+DOMAIN,zhinao.360.cn
+DOMAIN-SUFFIX,n.cn
+DOMAIN-SUFFIX,agnes-ai.cn
+# Institutes / others: InternLM / Liblib / FastGPT / Baichuan Ying / WPS AI
+DOMAIN-SUFFIX,internlm.org.cn
+DOMAIN-SUFFIX,liblib.art
+DOMAIN-SUFFIX,fastgpt.cn
+DOMAIN,ying.baichuan-ai.com
+DOMAIN-SUFFIX,wps.cn
+DOMAIN-SUFFIX,tongyi.com

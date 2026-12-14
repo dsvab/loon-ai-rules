@@ -7,8 +7,8 @@
 同公司不同品牌分开列 · 国际版走代理 · 国内版直连
 
 ![Loon](https://img.shields.io/badge/Loon-Rule_Set-000000?style=flat-square&logo=apple&logoColor=white)
-![AI](https://img.shields.io/badge/AI.lsr-391_rules-7C3AED?style=flat-square)
-![AI_CN](https://img.shields.io/badge/AI__CN.lsr-54_rules-DC2626?style=flat-square)
+![AI](https://img.shields.io/badge/AI.lsr-489_rules-7C3AED?style=flat-square)
+![AI_CN](https://img.shields.io/badge/AI__CN.lsr-83_rules-DC2626?style=flat-square)
 ![Updated](https://img.shields.io/badge/Updated-2026--12--15-059669?style=flat-square)
 
 </div>
@@ -21,8 +21,8 @@
 
 | 规则集 | 策略 | 条数 | Raw 链接 |
 | :--- | :---: | :---: | :--- |
-| 🌍 **AI**（海外 / 国际版） | 你的 AI 策略组 | 391 | [AI.lsr](https://raw.githubusercontent.com/dsvab/loon-ai-rules/main/AI.lsr) |
-| 🇨🇳 **AI_CN**（国内版） | `DIRECT` | 54 | [AI_CN.lsr](https://raw.githubusercontent.com/dsvab/loon-ai-rules/main/AI_CN.lsr) |
+| 🌍 **AI**（海外 / 国际版） | 你的 AI 策略组 | 489 | [AI.lsr](https://raw.githubusercontent.com/dsvab/loon-ai-rules/main/AI.lsr) |
+| 🇨🇳 **AI_CN**（国内版） | `DIRECT` | 83 | [AI_CN.lsr](https://raw.githubusercontent.com/dsvab/loon-ai-rules/main/AI_CN.lsr) |
 
 或者直接把这两行加进 Loon 配置的 `[Remote Rule]` 段（把 `AI` 换成你自己的策略组名）：
 
@@ -45,9 +45,9 @@ https://raw.githubusercontent.com/dsvab/loon-ai-rules/main/AI_CN.lsr, policy=DIR
 | **模型大厂** | OpenAI / ChatGPT / Sora / Codex · Anthropic / Claude · Google Gemini / AI Studio / NotebookLM / Vertex · Microsoft / GitHub Copilot / Azure AI · xAI / Grok · Meta AI / Llama · Mistral · Perplexity · Cohere · AI21 |
 | **其他模型厂商** | Sakana · Reka · Liquid · Arcee · Nous · Reflection · Inception · Thinking Machines · Poolside · Aleph Alpha · SambaNova · NVIDIA Build |
 | **分发 / 推理平台** | OpenRouter · Together · Fireworks · Groq · Cerebras · DeepInfra · Hyperbolic · Replicate · Baseten · Modal · RunPod · fal · Featherless · Anyscale · Lambda · Nebius · Hugging Face · Vercel AI Gateway · Cloudflare AI Gateway · AWS Bedrock · watsonx · Databricks |
-| **编程工具** | Kiro · Cursor · Devin / Windsurf · Kilo Code · Cline · Roo Code · Augment · Amp · Factory · Warp · Aider · Trae · Qoder · CodeBuddy · WorkBuddy · Antigravity · Amazon Q |
+| **编程工具** | Kiro · Cursor · Devin / Windsurf · Kilo Code · Cline · Roo Code · Augment · Amp · Factory · Warp · Aider · Trae · Qoder · CodeBuddy · WorkBuddy · Antigravity · Amazon Q · Supermaven · Greptile · Qodo |
 | **生成类** | Midjourney · Runway · Luma · Pika · Suno · ElevenLabs · Ideogram · Leonardo · Krea · Deepgram · Cartesia |
-| **中国厂商国际版** | Z.ai（智谱）· Qwen / Qwen Cloud / Wan · Kimi 国际版 · MiniMax / Hailuo / Talkie · Kling · PixVerse · Vidu · Skywork · BytePlus / Dreamina / Cici / Coze · StepFun 国际版 · SiliconFlow 国际版 |
+| **中国厂商国际版** | Z.ai（智谱）· Qwen / Qwen Cloud / Wan · Kimi 国际版 · MiniMax / Hailuo / Talkie · Kling · PixVerse · Vidu · Skywork · BytePlus / Dreamina / Cici / Coze · StepFun 国际版 · SiliconFlow 国际版 · Manus · Genspark · Fellou · Flowith · Monica · Sider · Felo |
 | **系统级** | Apple Intelligence |
 
 ### 🇨🇳 AI_CN.lsr — 直连
@@ -56,7 +56,7 @@ https://raw.githubusercontent.com/dsvab/loon-ai-rules/main/AI_CN.lsr, policy=DIR
 | :--- | :--- |
 | **模型厂商** | DeepSeek · 千问 / 通义 · Kimi 国内版 · 豆包 / 即梦 · 智谱 GLM · 文心一言 / ERNIE · MiniMax / 星野 · 阶跃星辰 · 混元 / 元宝 · MiMo · LongCat · 日日新 · 面壁 MiniCPM · 百川 · Yi · 天工 · 星火 |
 | **国内分发平台** | 魔搭 ModelScope · 硅基流动 · 阿里百炼 / DashScope · 火山方舟 · 百度千帆 · AI Studio |
-| **国内编程工具** | Trae 国内版 · Qoder 国内版 · CodeBuddy 国内版 · WorkBuddy 国内版 · 通义灵码 · 文心快码 Comate · Dumate |
+| **国内编程工具** | Trae 国内版 · Qoder 国内版 · CodeBuddy 国内版 · WorkBuddy 国内版 · 通义灵码 · 文心快码 Comate · Dumate · 美团猫爪 CatPaw · 京东 JoyCode · 蚂蚁 CodeFuse · 智谱 CodeGeeX · 百度秒哒 |
 
 ---
 
