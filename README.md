@@ -6,9 +6,11 @@
 
 同公司不同品牌分开列 · 国际版走代理 · 国内版直连
 
+**Balanced 修正版**：只保留核心 AI / API / 编程 / 生成端点，普通 SaaS 整站已删除，未验证域名 PENDING 停用，详见 [AUDIT_REPORT.md](AUDIT_REPORT.md) / [PENDING.md](PENDING.md) / [CHANGELOG.md](CHANGELOG.md)
+
 ![Loon](https://img.shields.io/badge/Loon-Rule_Set-000000?style=flat-square&logo=apple&logoColor=white)
-![AI](https://img.shields.io/badge/AI.lsr-494_rules-7C3AED?style=flat-square)
-![AI_CN](https://img.shields.io/badge/AI__CN.lsr-83_rules-DC2626?style=flat-square)
+![AI](https://img.shields.io/badge/AI.lsr-450_rules-7C3AED?style=flat-square)
+![AI_CN](https://img.shields.io/badge/AI__CN.lsr-78_rules-DC2626?style=flat-square)
 ![Updated](https://img.shields.io/badge/Updated-2026--12--15-059669?style=flat-square)
 
 </div>
@@ -21,8 +23,8 @@
 
 | 规则集 | 策略 | 条数 | Raw 链接 |
 | :--- | :---: | :---: | :--- |
-| 🌍 **AI**（海外 / 国际版） | 你的 AI 策略组 | 494 | [AI.lsr](https://raw.githubusercontent.com/dsvab/loon-ai-rules/main/AI.lsr) |
-| 🇨🇳 **AI_CN**（国内版） | `DIRECT` | 83 | [AI_CN.lsr](https://raw.githubusercontent.com/dsvab/loon-ai-rules/main/AI_CN.lsr) |
+| 🌍 **AI**（海外 / 国际版） | 你的 AI 策略组 | 450 | [AI.lsr](https://raw.githubusercontent.com/dsvab/loon-ai-rules/main/AI.lsr) |
+| 🇨🇳 **AI_CN**（国内版） | `DIRECT` | 78 | [AI_CN.lsr](https://raw.githubusercontent.com/dsvab/loon-ai-rules/main/AI_CN.lsr) |
 
 或者直接把这两行加进 Loon 配置的 `[Remote Rule]` 段（把 `AI` 换成你自己的策略组名）：
 
