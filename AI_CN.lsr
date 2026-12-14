@@ -1,0 +1,92 @@
+# NAME: AI_CN (Domestic AI providers, direct)
+# DESC: Chinese AI vendors by brand + domestic model distributors, recommended policy DIRECT.
+#       Proxying them is slower and may be flagged as overseas IP.
+# SOURCES: zhangmuzhi865-ship-it/surge-rules ai-domestic.list, plus 2026-12-15 audit by brand
+# UPDATED: 2026-12-15
+# TOTAL: 54
+# International editions (z.ai, qwen.ai, kimi.ai, minimax.io, workbuddy.ai ...) are in AI.lsr
+
+# ===== DeepSeek =====
+DOMAIN-SUFFIX,deepseek.com
+
+# ===== Alibaba: Qianwen / Tongyi / Bailian (Model Studio CN) / Lingma / QwenWork =====
+DOMAIN-SUFFIX,qianwen.com
+DOMAIN,dashscope.aliyuncs.com
+DOMAIN,tongyi.aliyun.com
+DOMAIN,bailian.aliyun.com
+DOMAIN,bailian.console.aliyun.com
+DOMAIN,lingma.aliyun.com
+DOMAIN-SUFFIX,qwenwork.cn
+DOMAIN-SUFFIX,qoder.cn
+
+# ===== Moonshot / Kimi domestic (kimi.ai is international, in AI.lsr) =====
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,moonshot.cn
+
+# ===== ByteDance: Doubao / Jimeng / Volcano Ark / Coze CN / Trae CN =====
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,jimeng.jianying.com
+DOMAIN-SUFFIX,volcengine.com
+DOMAIN,ark.cn-beijing.volces.com
+DOMAIN,ark.cn-shanghai.volces.com
+DOMAIN-SUFFIX,coze.cn
+DOMAIN-SUFFIX,trae.com.cn
+
+# ===== Zhipu GLM domestic =====
+DOMAIN-SUFFIX,chatglm.cn
+DOMAIN-SUFFIX,bigmodel.cn
+DOMAIN-SUFFIX,zhipuai.cn
+
+# ===== Baidu: Wenxin / ERNIE / Qianfan / Comate / Dumate =====
+DOMAIN,yiyan.baidu.com
+DOMAIN,wenxin.baidu.com
+DOMAIN,ai.baidu.com
+DOMAIN,ernie.baidu.com
+DOMAIN,qianfan.cloud.baidu.com
+DOMAIN,qianfan.baidubce.com
+DOMAIN,comate.baidu.com
+DOMAIN-SUFFIX,dumate.cn
+
+# ===== MiniMax domestic / Xingye =====
+DOMAIN-SUFFIX,minimax.com
+DOMAIN-SUFFIX,minimaxi.com
+DOMAIN-SUFFIX,xingyeai.com
+
+# ===== StepFun domestic =====
+DOMAIN-SUFFIX,stepfun.com
+
+# ===== Tencent: Hunyuan / Yuanbao / CodeBuddy CN / WorkBuddy CN =====
+DOMAIN-SUFFIX,hunyuan.tencent.com
+DOMAIN,yuanbao.tencent.com
+DOMAIN,api.hunyuan.cloud.tencent.com
+DOMAIN,hunyuan.tencentcloudapi.com
+DOMAIN-SUFFIX,codebuddy.cn
+DOMAIN-SUFFIX,workbuddy.cn
+
+# ===== Xiaomi MiMo / Meituan LongCat / Ant Ling =====
+DOMAIN-SUFFIX,mimo.mi.com
+DOMAIN-SUFFIX,xiaomimimo.com
+DOMAIN-SUFFIX,longcat.chat
+DOMAIN-SUFFIX,longcat.ai
+
+# ===== SenseTime SenseNova / Huawei Pangu / ModelBest MiniCPM =====
+DOMAIN-SUFFIX,sensenova.cn
+DOMAIN-SUFFIX,modelbest.cn
+
+# ===== Baichuan / 01.AI Yi / Kunlun Tiangong =====
+DOMAIN-SUFFIX,baichuan-ai.com
+DOMAIN-SUFFIX,zero-one.ai
+DOMAIN-SUFFIX,tiangong.cn
+
+# ===== iFlytek Spark =====
+DOMAIN-SUFFIX,xfyun.cn
+DOMAIN-SUFFIX,xf-yun.com
+DOMAIN,xinghuo.xfyun.cn
+
+# ===== Domestic model distributors / aggregators =====
+# SiliconFlow CN (siliconflow.com international is in AI.lsr)
+DOMAIN-SUFFIX,siliconflow.cn
+# ModelScope
+DOMAIN-SUFFIX,modelscope.cn
+# Baidu AI Studio
+DOMAIN,aistudio.baidu.com
