@@ -3,7 +3,8 @@
 #       Proxying them is slower and may be flagged as overseas IP.
 # SOURCES: zhangmuzhi865-ship-it/surge-rules ai-domestic.list, plus 2026-12-15 audit by brand
 # UPDATED: 2026-12-15
-# TOTAL: 83
+# POLICY: Balanced (精准平衡) - core AI / API / coding / generation only; ordinary SaaS removed; unverified = PENDING commented
+# TOTAL: 78
 # International editions (z.ai, qwen.ai, kimi.ai, minimax.io, workbuddy.ai ...) are in AI.lsr
 
 # ===== DeepSeek =====
@@ -81,7 +82,6 @@ DOMAIN-SUFFIX,tiangong.cn
 # ===== iFlytek Spark =====
 DOMAIN-SUFFIX,xfyun.cn
 DOMAIN-SUFFIX,xf-yun.com
-DOMAIN,xinghuo.xfyun.cn
 
 # ===== Domestic model distributors / aggregators =====
 # SiliconFlow CN (siliconflow.com international is in AI.lsr)
@@ -113,17 +113,14 @@ DOMAIN,ai.catpaw.meituan.com
 DOMAIN,joycode.jd.com
 DOMAIN,codefuse.alipay.com
 DOMAIN-SUFFIX,codegeex.cn
-DOMAIN,autoglm.zhipuai.cn
 # iFlytek Astron / Youdao LobsterAI / 360 Zhinao+Nano / Agnes CN
-DOMAIN,agent.xfyun.cn
 DOMAIN,lobsterai.youdao.com
 DOMAIN,zhinao.360.cn
-DOMAIN-SUFFIX,n.cn
+# PENDING: DOMAIN-SUFFIX,n.cn  # 360 纳米 AI 与其他 n.cn 服务边界未验证，整站后缀过宽；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
 DOMAIN-SUFFIX,agnes-ai.cn
 # Institutes / others: InternLM / Liblib / FastGPT / Baichuan Ying / WPS AI
 DOMAIN-SUFFIX,internlm.org.cn
 DOMAIN-SUFFIX,liblib.art
 DOMAIN-SUFFIX,fastgpt.cn
-DOMAIN,ying.baichuan-ai.com
 DOMAIN-SUFFIX,wps.cn
 DOMAIN-SUFFIX,tongyi.com
