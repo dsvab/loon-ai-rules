@@ -4,7 +4,7 @@
 #          zhangmuzhi865-ship-it/surge-rules, v2fly/domain-list-community, blackmatrix7/ios_rule_script,
 #          plus 2026-12-15 audit: all model vendors (by brand) + inference/distribution platforms
 # UPDATED: 2026-12-15
-# TOTAL: 489
+# TOTAL: 494
 # NOTE: Domestic editions of Chinese AI vendors (DeepSeek, Qwen CN, Kimi CN, Doubao...) are NOT here, see AI_CN.lsr (DIRECT).
 #       Their international editions ARE here. Same company, different brands are listed separately.
 
@@ -535,6 +535,13 @@ DOMAIN-SUFFIX,notta.ai
 DOMAIN-SUFFIX,plaud.ai
 DOMAIN-SUFFIX,replika.com
 DOMAIN-SUFFIX,janitorai.com
+
+# ===== Tera family (agent workspace / terminal ADE / TeraBox AI / Teradata Tera) =====
+DOMAIN-SUFFIX,thetera.app
+DOMAIN-SUFFIX,terax.app
+DOMAIN-SUFFIX,tera-ai.com
+DOMAIN-SUFFIX,terabox.com
+DOMAIN-SUFFIX,teradata.com
 
 # ===== Apple Intelligence (from ddgksf2013 + kelee) =====
 # Warning: gateway.icloud.com and apps.mzstatic.com are shared Apple services; if iCloud/App Store
