@@ -26,7 +26,7 @@
 ## 风险说明
 
 - `DOMAIN-SUFFIX` 匹配主域名及全部子域名。对共享平台已优先删除整站或 PENDING 停用，但保留的厂商主域名（如模型厂商官网域名）仍会覆盖其子域名，这是 Balanced 策略下为保证登录/API 可用所作的取舍。
-- Apple Intelligence 相关共享端点（iCloud 网关、App Store 静态资源、Private Relay、CDN）已全部 PENDING 停用，避免误伤 iCloud / App Store。代价：Apple Intelligence 的部分请求可能不走 AI 策略组，需真实请求日志验证后再逐项启用。
+- Apple 相关规则已按维护者要求整段移除（2026-12-15），本规则集不含 iCloud / App Store / Apple Intelligence 域名。
 - LiveKit 共享 RTC 域名（host/turn）已 PENDING 停用；`chatgpt.livekit.cloud` 为 ChatGPT 专用子域名，保留。
 - 本次审计基于域名归属、产品定位与共享基础设施判断，未做逐域名真实流量抓包；无法验证者已标记 PENDING，未伪造测试结果。
 

@@ -50,7 +50,6 @@ https://raw.githubusercontent.com/dsvab/loon-ai-rules/main/AI_CN.lsr, policy=DIR
 | **编程工具** | Kiro · Cursor · Devin / Windsurf · Kilo Code · Cline · Roo Code · Augment · Amp · Factory · Warp · Aider · Trae · Qoder · CodeBuddy · WorkBuddy · Antigravity · Amazon Q · Supermaven · Greptile · Qodo |
 | **生成类** | Midjourney · Runway · Luma · Pika · Suno · ElevenLabs · Ideogram · Leonardo · Krea · Deepgram · Cartesia |
 | **中国厂商国际版** | Z.ai（智谱）· Qwen / Qwen Cloud / Wan · Kimi 国际版 · MiniMax / Hailuo / Talkie · Kling · PixVerse · Vidu · Skywork · BytePlus / Dreamina / Cici / Coze · StepFun 国际版 · SiliconFlow 国际版 · Manus · Genspark · Fellou · Flowith · Monica · Sider · Felo |
-| **系统级** | Apple Intelligence |
 
 ### 🇨🇳 AI_CN.lsr — 直连
 
@@ -81,7 +80,7 @@ https://raw.githubusercontent.com/dsvab/loon-ai-rules/main/AI_CN.lsr, policy=DIR
 
 ## ⚠️ 注意事项
 
-- **Apple Intelligence** 里有 `gateway.icloud.com`、`apps.mzstatic.com` 这类和 iCloud / App Store 共用的域名。如果代理后 iCloud 或 App Store 出问题，把 Apple 那一段单独拆出来关掉。
+- 本规则集不含 Apple / iCloud / App Store 相关域名，苹果服务走你配置里原有的策略。
 - **可选依赖**（登录、支付、遥测等共享域名）在 `AI.lsr` 末尾，默认注释掉。某个 AI 服务登录不上时，再按需取消注释。
 - `ai.com`、`chat.com`、`hf.co` 这类短域名后缀覆盖面比较大，可能会顺带命中同域名下的其他服务，介意的话可以手动删掉。
 - 规则只负责**分流**，不保证某个服务在你节点所在地区可用。

@@ -1,6 +1,6 @@
 # NAME: AI (Overseas AI providers, proxy)
 # DESC: Merged Loon rule set for overseas AI vendors + model distributors, route to your AI policy group
-# SOURCES: kelee.one AI.lsr (via mirror), ddgksf2013 AppleIntelligence.list, VPSDance/ai-proxy-rules,
+# SOURCES: kelee.one AI.lsr (via mirror), VPSDance/ai-proxy-rules,
 #          zhangmuzhi865-ship-it/surge-rules, v2fly/domain-list-community, blackmatrix7/ios_rule_script,
 #          plus 2026-12-15 audit: all model vendors (by brand) + inference/distribution platforms
 # UPDATED: 2026-12-15
@@ -515,21 +515,6 @@ DOMAIN-SUFFIX,janitorai.com
 # PENDING: DOMAIN-SUFFIX,thetera.app  # 缺少官方域名清单/实际请求日志证明其 AI 服务端点范围；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
 # PENDING: DOMAIN-SUFFIX,terax.app  # 缺少官方域名清单/实际请求日志；本地 ADE 可能只走用户自备 Key；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
 # PENDING: DOMAIN-SUFFIX,tera-ai.com  # 厂商身份与 AI 服务端点未逐项验证；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
-
-# ===== Apple Intelligence (from ddgksf2013 + kelee) =====
-# Warning: gateway.icloud.com and apps.mzstatic.com are shared Apple services; if iCloud/App Store
-# misbehave, move this section to AppleIntelligence.lsr and apply a separate policy.
-# PENDING: DOMAIN-SUFFIX,apple-relay.akamaized.net  # Apple Private Relay / CDN 共享基础设施，无 Apple Intelligence 专用证据；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
-# PENDING: DOMAIN-SUFFIX,apple-relay.apple.com  # Apple Private Relay 共享基础设施；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
-# PENDING: DOMAIN-SUFFIX,apple-relay.cloudflare.com  # Cloudflare 共享基础设施；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
-# PENDING: DOMAIN-SUFFIX,apple-relay.fastly-edge.com  # Fastly CDN 共享基础设施；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
-# PENDING: DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net  # Apple Private Relay DNS 共享基础设施；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
-# PENDING: DOMAIN-SUFFIX,apps.mzstatic.com  # App Store 共享静态资源域名；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
-# PENDING: DOMAIN-SUFFIX,cp4.cloudflare.com  # Cloudflare 共享基础设施；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
-# PENDING: DOMAIN-SUFFIX,gateway.icloud.com  # iCloud 共享网关；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
-# PENDING: DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com  # Apple 共享服务，未验证为 Apple Intelligence 专用；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
-# PENDING: DOMAIN-SUFFIX,guzzoni.apple.com  # Siri/Apple 共享服务，未逐项验证 Apple Intelligence 依赖；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
-# PENDING: DOMAIN-SUFFIX,smoot.apple.com  # Apple 共享服务，未验证为 Apple Intelligence 专用；验证方法：官方文档/域名清单或真实请求日志确认 AI 专用后再启用
 
 # ===== Optional shared dependencies (login / payment / telemetry), disabled by default =====
 # Uncomment if login or checkout fails; these are broad third-party domains.

@@ -79,3 +79,7 @@
 ### 移动
 
 - 无跨文件移动。国内版仍在 AI_CN.lsr，国际版仍在 AI.lsr。
+
+## 移除 Apple 规则（2026-12-15）
+
+按维护者要求，Apple Intelligence 整段（含 11 条 PENDING 共享端点）从 AI.lsr 与 PENDING.md 中彻底删除，不再保留审计注释。AI.lsr 启用规则仍为 450 条，PENDING 剩 6 条。
